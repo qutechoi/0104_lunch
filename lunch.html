@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lunch Roulette | 오늘 점심 뭐 먹지?</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+
+<body>
+
+    <h1>TODAY LUNCH</h1>
+    <div class="result-display" id="result-display">Are you ready?</div>
+
+    <div class="container">
+        <!-- Roulette Section -->
+        <section class="roulette-container">
+            <div class="roulette-wrapper">
+                <div class="arrow"></div>
+                <!-- Canvas size will be handled by CSS/JS for high DPI -->
+                <canvas id="roulette-canvas" width="800" height="800"></canvas>
+            </div>
+            <button id="spin-btn" class="spin-btn">SPIN NOW</button>
+        </section>
+
+        <!-- Menu Management Section -->
+        <section class="menu-panel">
+            <h2>Menu List</h2>
+            <div class="input-group">
+                <input type="text" id="menu-input" placeholder="메뉴 추가하기..." maxlength="15">
+                <button id="add-btn">Add</button>
+            </div>
+            <ul class="menu-list" id="menu-list">
+                <!-- Javascript will populate this -->
+            </ul>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
